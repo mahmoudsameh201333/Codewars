@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Kata/Kata.csproj" Id="9f005f1e-607c-4301-8a60-5a89baffb12c" />
+  <Project Path="MakeUpperCase/MakeUpperCase.csproj" />
+  <Project Path="problems2/problems2.csproj" Id="8a14a578-e09d-4182-af76-136935b4712a" />
+</Solution>
